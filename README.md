@@ -1,4 +1,4 @@
-# spot-bot
+# SpotBot 🎵
 
 Discord bot to scan spotify links in a channel and add them to a playlist when the user utilizes reactions to confirm, or does not add the song if the user denies the request to add it to the playlist.
 
@@ -6,17 +6,21 @@ Discord bot to scan spotify links in a channel and add them to a playlist when t
 ![discord.py](https://img.shields.io/badge/discord.py-2.3%2B-5865F2?logo=discord)
 ![Spotipy](https://img.shields.io/badge/Spotipy-2.23%2B-1DB954?logo=spotify)
 ![License](https://img.shields.io/badge/license-MIT-green)
+[![Deployed on Railway](https://img.shields.io/badge/Deployed-Railway-purple)]()
 
 ---
 
+## 🛠️ Tech Stack
+- **Language:** Python
+- **Libraries:** `discord.py`, `spotipy`, `python-dotenv`
+- **Deployment:** Railway, Docker (optional)
+
 ## Features
 
-- Detects Spotify track links posted in a designated Discord channel
-- Fetches the track name, artist(s), and playlist name from the Spotify API
-- Posts a confirmation prompt in the channel mentioning the user
-- Reacts with ✅ / ❌ — user clicks to confirm or cancel
-- Adds the track to your Spotify playlist on confirmation
-- Handles pending confirmations, API errors, and invalid links
+- **Passive Listening:** No slash commands required; detects Spotify URLs in real-time via Discord WebSockets.
+- **Spotify API Integration:** Handles OAuth2 authentication and playlist mutation via `Spotipy`.
+- **Asynchronous Architecture:** Built on `asyncio` to handle multiple concurrent link detections without blocking the event loop.
+- **Cloud Deployment:** Containerized and deployed via Railway for 24/7 uptime.
 
 ---
 
@@ -44,7 +48,7 @@ Discord bot to scan spotify links in a channel and add them to a playlist when t
  
 ---
 
-## Running Locally
+## ⚙️ Local Setup
  
 ```bash
 # Clone the repo
